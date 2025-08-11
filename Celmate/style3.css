@@ -1,0 +1,216 @@
+/* Use Google Fonts for a modern look */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(rgba(8, 27, 41, 0.85), rgba(0, 238, 255, 0.15)), url(celebration.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-size: cover;
+}
+
+.profile-container {
+    background: linear-gradient(135deg, rgba(8,27,41,0.95) 70%, #0ef 100%);
+    border: 2px solid #0ef;
+    box-shadow: 0 0 30px #0ef;
+    padding: 32px 28px;
+    width: 420px;
+    border-radius: 18px;
+    backdrop-filter: blur(2px);
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.profile-header h1 {
+    margin: 0;
+    color: #0ef;
+    font-size: 2rem;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.profile-header p {
+    color: #fff;
+    font-size: 15px;
+    opacity: 0.85;
+}
+
+.input-box {
+    margin-bottom: 18px;
+}
+
+.input-box label {
+    display: block;
+    margin-bottom: 6px;
+    color: #0ef;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #0ef;
+    border-radius: 7px;
+    font-size: 16px;
+    background: rgba(8,27,41,0.7);
+    color: #fff;
+    transition: border-color 0.3s;
+}
+
+.input-box input:focus {
+    border-color: #fff;
+    outline: none;
+}
+
+.btn,
+.edit-btn,
+.delete-btn,
+.email-btn {
+    position: relative;
+    width: 100%;
+    max-width: 160px;
+    height: 40px;
+    margin: 8px 4px 0 0;
+    background: transparent;
+    border: 2px solid #0ef;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 600;
+    z-index: 1;
+    overflow: hidden;
+    transition: box-shadow 0.3s;
+    box-shadow: 0 0 8px rgba(0, 238, 255, 0.2);
+}
+
+.btn::before,
+.edit-btn::before,
+.delete-btn::before,
+.email-btn::before {
+    content: '';
+    position: absolute;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 300%;
+    background: linear-gradient(90deg, #081b29, #0ef, #081b29, #0ef);
+    z-index: -1;
+    transition: top 0.5s;
+}
+
+.btn:hover::before,
+.edit-btn:hover::before,
+.delete-btn:hover::before,
+.email-btn:hover::before {
+    top: 0;
+}
+
+.btn:hover,
+.edit-btn:hover,
+.delete-btn:hover,
+.email-btn:hover {
+    box-shadow: 0 0 16px ;
+}
+
+.edit-btn, .delete-btn, .email-btn {
+    width: auto;
+    min-width: 70px;
+    height: 32px;
+    font-size: 15px;
+    font-weight: 700;
+    margin-right: 8px;
+    margin-top: 6px;
+    display: inline-block;
+}
+
+.delete-btn {
+    border-color: #ff4d4d;
+    color: #ff4d4d;
+}
+
+.delete-btn::before {
+    background: linear-gradient(90deg, #081b29, #ff4d4d, #081b29, #ff4d4d);
+}
+
+.email-btn {
+    border-color: #0ef;
+    color: #0ef;
+}
+
+.email-btn::before {
+    background: linear-gradient(90deg, #081b29, #0ef, #081b29, #0ef);
+}
+
+.reminders-list {
+    margin-top: 24px;
+}
+
+.reminders-list h2 {
+    margin: 0 0 12px 0;
+    color: #0ef;
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.reminders-list ul {
+    list-style-type: none;
+    padding: 0;
+    font-weight: 500;
+    font-size: 17px;
+}
+
+.reminders-list ul li {
+    padding: 12px 16px;
+    background: rgba(0,238,255,0.09);
+    margin-bottom: 12px;
+    border-radius: 8px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(0, 238, 255, 0.1);
+}
+
+.reminders-list ul li:hover {
+    background: rgba(0,238,255,0.18);
+    box-shadow: 0 4px 16px;
+}
+
+.reminders-list ul li div {
+    display: flex;
+    gap: 6px;
+}
+
+@media (max-width: 600px) {
+    .profile-container {
+        width: 98vw;
+        padding: 18px 6vw;
+    }
+    .reminders-list ul li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+    
+
+.wrapper .bg-animate::before {
+    content: '';
+    position: absolute;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 300%;
+    background: linear-gradient(45deg, #081b29, #0ef);
+    z-index: -1;
+    transition: top 0.5s;
+}
